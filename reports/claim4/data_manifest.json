@@ -6,7 +6,7 @@
   "note": "Prices are not stored in the repository (docs/decisions.md D29).",
   "provider": "Alpaca market data API (data.alpaca.markets)",
   "rows": 2772,
-  "sha256": "5666096d5a38a0f90b1f04772bf63220f52cc6a8853b2d61980d2c6274e6cfc5",
+  "sha256": "c293a724e69681994c872d80c3d190ca8ea1001253ae9097ccc111a936ec137f",
   "start": "2026-06-01",
   "symbols": {
     "AMD": {

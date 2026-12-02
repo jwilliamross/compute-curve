@@ -1,8 +1,8 @@
 # Claim 4 evaluation: does our GPU rental index lead compute-linked equities?
 
-Generated 2026-12-01T12:09:56.843176+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
+Generated 2026-12-02T18:29:17.452064+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
 
-Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `728799bb6585dc86...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
+Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `f6de30c1b73c6f4a...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
 
 This report shows aggregate statistics only. Outcome: category-balanced basket of 21 compute-linked stocks minus XLK, from the open after the signal to the close h sessions later.
 
@@ -11,16 +11,16 @@ This report shows aggregate statistics only. Outcome: category-balanced basket o
 - **No signal passed the validation gate. The paper strategy stays in shadow mode.**
 - Family P (primary lead-lag): 0 of 18 tests pass after Holm and the permutation check.
 - Family E (event study): 0 of 6 pass; events per GPU and horizon range from 1 to 9 (minimum for inference: 10).
-- Family W (walk-forward): 0 of 18 pass; at most 51 out-of-sample forecasts (minimum: 120).
+- Family W (walk-forward): 0 of 18 pass; at most 52 out-of-sample forecasts (minimum: 120).
 - Family S (bucket baskets, secondary): 1 of 54 pass at a false discovery rate of 10%.
 
 ## Sample and power
 
 | horizon (sessions) | windows | first | last | MDE |rho|, alpha 0.05 | MDE |rho|, Holm first step |
 |---|---|---|---|---|---|
-| 1 | 71 | 2026-08-20 | 2026-11-30 | 0.33 | 0.43 |
-| 5 | 67 | 2026-08-20 | 2026-11-23 | 0.34 | 0.45 |
-| 20 | 52 | 2026-08-20 | 2026-11-02 | 0.38 | 0.50 |
+| 1 | 72 | 2026-08-20 | 2026-12-01 | 0.33 | 0.43 |
+| 5 | 68 | 2026-08-20 | 2026-11-24 | 0.33 | 0.44 |
+| 20 | 53 | 2026-08-20 | 2026-11-03 | 0.38 | 0.49 |
 
 MDE: smallest correlation detectable with 80% power (Fisher z). Windows overlap for h > 1, so the effective sample is smaller still. Realistic predictive correlations for daily returns are 0.1 or less; detecting 0.1 after Holm needs about 1,463 sessions.
 
@@ -30,24 +30,24 @@ Slope: excess return in % for a signal change of 0.01. rho: Pearson correlation 
 
 | signal | h | n | non-zero | slope | rho | rho 95% CI | p HAC | p adj | p perm | passes | note |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| level_h100 | 1 | 71 | 33 | -0.005 | -0.004 | [-0.27, 0.18] | 0.970 | 1.000 | 0.958 | False |  |
-| level_h100 | 5 | 67 | 30 | 0.147 | 0.045 | [-0.18, 0.21] | 0.525 | 1.000 | 0.678 | False |  |
-| level_h100 | 20 | 52 | 20 | n/a | -0.139 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| level_b200 | 1 | 71 | 26 | -0.399 | -0.295 | [-0.48, -0.13] | 0.011 | 0.205 | 0.014 | False |  |
-| level_b200 | 5 | 67 | 26 | -0.309 | -0.099 | [-0.26, 0.07] | 0.197 | 1.000 | 0.356 | False |  |
-| level_b200 | 20 | 52 | 23 | n/a | -0.247 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| disp_h100 | 1 | 71 | 54 | 0.045 | 0.053 | [-0.13, 0.26] | 0.615 | 1.000 | 0.648 | False |  |
-| disp_h100 | 5 | 67 | 52 | -0.219 | -0.110 | [-0.36, 0.12] | 0.273 | 1.000 | 0.153 | False |  |
-| disp_h100 | 20 | 52 | 44 | n/a | -0.072 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| disp_b200 | 1 | 71 | 15 | 0.147 | 0.234 | [-0.06, 0.43] | 0.013 | 0.223 | 0.085 | False |  |
-| disp_b200 | 5 | 67 | 15 | 0.103 | 0.071 | [-0.18, 0.23] | 0.399 | 1.000 | 0.525 | False |  |
-| disp_b200 | 20 | 52 | 11 | n/a | 0.204 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| avail_h100 | 1 | 71 | 21 | -0.004 | -0.049 | [-0.25, 0.20] | 0.700 | 1.000 | 0.676 | False |  |
-| avail_h100 | 5 | 67 | 21 | -0.008 | -0.044 | [-0.19, 0.09] | 0.405 | 1.000 | 0.390 | False |  |
-| avail_h100 | 20 | 52 | 15 | n/a | -0.018 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| avail_b200 | 1 | 71 | 16 | -0.003 | -0.044 | [-0.25, 0.20] | 0.735 | 1.000 | 0.704 | False |  |
-| avail_b200 | 5 | 67 | 16 | -0.008 | -0.046 | [-0.19, 0.09] | 0.367 | 1.000 | 0.508 | False |  |
-| avail_b200 | 20 | 52 | 13 | n/a | -0.026 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| level_h100 | 1 | 72 | 33 | -0.007 | -0.005 | [-0.28, 0.18] | 0.961 | 1.000 | 0.931 | False |  |
+| level_h100 | 5 | 68 | 30 | 0.143 | 0.043 | [-0.17, 0.19] | 0.540 | 1.000 | 0.683 | False |  |
+| level_h100 | 20 | 53 | 20 | n/a | -0.138 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| level_b200 | 1 | 72 | 26 | -0.404 | -0.296 | [-0.47, -0.13] | 0.010 | 0.185 | 0.014 | False |  |
+| level_b200 | 5 | 68 | 26 | -0.329 | -0.103 | [-0.25, 0.05] | 0.158 | 1.000 | 0.367 | False |  |
+| level_b200 | 20 | 53 | 23 | n/a | -0.249 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| disp_h100 | 1 | 72 | 54 | 0.045 | 0.052 | [-0.13, 0.26] | 0.621 | 1.000 | 0.611 | False |  |
+| disp_h100 | 5 | 68 | 52 | -0.221 | -0.108 | [-0.36, 0.12] | 0.270 | 1.000 | 0.200 | False |  |
+| disp_h100 | 20 | 53 | 44 | n/a | -0.072 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| disp_b200 | 1 | 72 | 15 | 0.147 | 0.232 | [-0.07, 0.42] | 0.012 | 0.204 | 0.097 | False |  |
+| disp_b200 | 5 | 68 | 15 | 0.104 | 0.070 | [-0.17, 0.22] | 0.386 | 1.000 | 0.500 | False |  |
+| disp_b200 | 20 | 53 | 11 | n/a | 0.201 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| avail_h100 | 1 | 72 | 21 | -0.004 | -0.048 | [-0.24, 0.19] | 0.700 | 1.000 | 0.611 | False |  |
+| avail_h100 | 5 | 68 | 21 | -0.008 | -0.043 | [-0.19, 0.08] | 0.409 | 1.000 | 0.483 | False |  |
+| avail_h100 | 20 | 53 | 15 | n/a | -0.019 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| avail_b200 | 1 | 72 | 16 | -0.003 | -0.043 | [-0.24, 0.20] | 0.735 | 1.000 | 0.625 | False |  |
+| avail_b200 | 5 | 68 | 16 | -0.008 | -0.046 | [-0.19, 0.08] | 0.368 | 1.000 | 0.517 | False |  |
+| avail_b200 | 20 | 53 | 13 | n/a | -0.027 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
 
 ## Family E: event study on index moves of 2% or more
 
@@ -66,24 +66,24 @@ Baselines: B0 zero excess return; B1 expanding mean. R2 OS: out-of-sample R-squa
 
 | signal | h | OOS | R2 OS vs B0 | R2 OS vs B1 | CW p B0 | CW p B1 | hit rate | p Holm | passes | note |
 |---|---|---|---|---|---|---|---|---|---|---|
-| level_h100 | 1 | 51 | -0.140 | -0.141 | 0.656 | 0.785 | 0.529 | 1.000 | False | 51 out-of-sample forecasts < 120 required |
-| level_h100 | 5 | 43 | 0.128 | -0.061 | 0.020 | 0.434 | 0.814 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| level_h100 | 20 | 13 | 0.873 | 0.034 | n/a | n/a | 1.000 | n/a | False | 13 out-of-sample forecasts < 120 required |
-| level_b200 | 1 | 51 | -0.093 | -0.095 | 0.039 | 0.035 | 0.569 | 0.698 | False | 51 out-of-sample forecasts < 120 required |
-| level_b200 | 5 | 43 | 0.187 | 0.011 | 0.001 | 0.107 | 0.814 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| level_b200 | 20 | 13 | 0.885 | 0.125 | n/a | n/a | 1.000 | n/a | False | 13 out-of-sample forecasts < 120 required |
-| disp_h100 | 1 | 51 | -0.015 | -0.017 | 0.579 | 0.900 | 0.529 | 1.000 | False | 51 out-of-sample forecasts < 120 required |
-| disp_h100 | 5 | 43 | 0.158 | -0.024 | 0.013 | 0.868 | 0.744 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| disp_h100 | 20 | 13 | 0.840 | -0.212 | n/a | n/a | 1.000 | n/a | False | 13 out-of-sample forecasts < 120 required |
-| disp_b200 | 1 | 51 | -0.014 | -0.015 | 0.146 | 0.158 | 0.549 | 1.000 | False | 51 out-of-sample forecasts < 120 required |
-| disp_b200 | 5 | 43 | 0.167 | -0.013 | 0.004 | 0.418 | 0.767 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| disp_b200 | 20 | 13 | 0.875 | 0.052 | n/a | n/a | 1.000 | n/a | False | 13 out-of-sample forecasts < 120 required |
-| avail_h100 | 1 | 51 | -0.794 | -0.796 | 0.319 | 0.425 | 0.529 | 1.000 | False | 51 out-of-sample forecasts < 120 required |
-| avail_h100 | 5 | 43 | -21.860 | -26.808 | 0.482 | 0.630 | 0.721 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| avail_h100 | 20 | 13 | -47.825 | -369.622 | n/a | n/a | 0.615 | n/a | False | 13 out-of-sample forecasts < 120 required |
-| avail_b200 | 1 | 51 | -0.100 | -0.101 | 0.733 | 0.838 | 0.529 | 1.000 | False | 51 out-of-sample forecasts < 120 required |
-| avail_b200 | 5 | 43 | 0.186 | 0.010 | 0.006 | 0.131 | 0.744 | 1.000 | False | 43 out-of-sample forecasts < 120 required |
-| avail_b200 | 20 | 13 | 0.601 | -2.028 | n/a | n/a | 1.000 | n/a | False | 13 out-of-sample forecasts < 120 required |
+| level_h100 | 1 | 52 | -0.142 | -0.137 | 0.682 | 0.785 | 0.519 | 1.000 | False | 52 out-of-sample forecasts < 120 required |
+| level_h100 | 5 | 44 | 0.099 | -0.057 | 0.028 | 0.434 | 0.795 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| level_h100 | 20 | 14 | 0.836 | 0.031 | n/a | n/a | 1.000 | n/a | False | 14 out-of-sample forecasts < 120 required |
+| level_b200 | 1 | 52 | -0.094 | -0.089 | 0.041 | 0.033 | 0.558 | 0.744 | False | 52 out-of-sample forecasts < 120 required |
+| level_b200 | 5 | 44 | 0.158 | 0.012 | 0.002 | 0.097 | 0.795 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| level_b200 | 20 | 14 | 0.850 | 0.116 | n/a | n/a | 1.000 | n/a | False | 14 out-of-sample forecasts < 120 required |
+| disp_h100 | 1 | 52 | -0.021 | -0.016 | 0.639 | 0.901 | 0.519 | 1.000 | False | 52 out-of-sample forecasts < 120 required |
+| disp_h100 | 5 | 44 | 0.129 | -0.022 | 0.020 | 0.865 | 0.727 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| disp_h100 | 20 | 14 | 0.803 | -0.165 | n/a | n/a | 1.000 | n/a | False | 14 out-of-sample forecasts < 120 required |
+| disp_b200 | 1 | 52 | -0.019 | -0.014 | 0.164 | 0.157 | 0.538 | 1.000 | False | 52 out-of-sample forecasts < 120 required |
+| disp_b200 | 5 | 44 | 0.138 | -0.012 | 0.007 | 0.418 | 0.750 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| disp_b200 | 20 | 14 | 0.836 | 0.034 | n/a | n/a | 1.000 | n/a | False | 14 out-of-sample forecasts < 120 required |
+| avail_h100 | 1 | 52 | -0.783 | -0.775 | 0.342 | 0.425 | 0.519 | 1.000 | False | 52 out-of-sample forecasts < 120 required |
+| avail_h100 | 5 | 44 | -21.110 | -24.950 | 0.491 | 0.630 | 0.705 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| avail_h100 | 20 | 14 | -47.671 | -286.357 | n/a | n/a | 0.643 | n/a | False | 14 out-of-sample forecasts < 120 required |
+| avail_b200 | 1 | 52 | -0.103 | -0.098 | 0.758 | 0.838 | 0.519 | 1.000 | False | 52 out-of-sample forecasts < 120 required |
+| avail_b200 | 5 | 44 | 0.156 | 0.009 | 0.010 | 0.131 | 0.727 | 1.000 | False | 44 out-of-sample forecasts < 120 required |
+| avail_b200 | 20 | 14 | 0.567 | -1.556 | n/a | n/a | 1.000 | n/a | False | 14 out-of-sample forecasts < 120 required |
 
 ## Gate G3: long-short strategy on the walk-forward forecasts, net of costs
 
@@ -91,24 +91,24 @@ Trades only when the forecast exceeds the round-trip cost. Mean net return per w
 
 | signal | h | windows | trades | Sharpe | 95% CI | passes | 0x | 0.5x | 1x | 2x | 4x |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| level_h100 | 1 | 51 | 10 | -2.000 | [-5.70, 2.00] | False | -0.056 | -0.095 | -0.133 | -0.211 | -0.367 |
-| level_h100 | 5 | 43 | 36 | 3.844 | [0.51, 8.36] | True | 3.020 | 2.819 | 2.618 | 2.217 | 1.415 |
-| level_h100 | 20 | 13 | 13 | 8.619 | n/a | False | 8.734 | 8.345 | 7.957 | 7.180 | 5.626 |
-| level_b200 | 1 | 51 | 8 | 2.412 | [-2.35, 6.13] | False | 0.178 | 0.147 | 0.116 | 0.053 | -0.072 |
-| level_b200 | 5 | 43 | 37 | 4.241 | [0.77, 9.33] | True | 3.308 | 3.102 | 2.896 | 2.483 | 1.659 |
-| level_b200 | 20 | 13 | 13 | 8.619 | n/a | False | 8.734 | 8.345 | 7.957 | 7.180 | 5.626 |
-| disp_h100 | 1 | 51 | 1 | -2.223 | [-3.93, 0.00] | False | -0.050 | -0.054 | -0.058 | -0.066 | -0.082 |
-| disp_h100 | 5 | 43 | 37 | 3.452 | [0.21, 8.23] | True | 2.909 | 2.705 | 2.501 | 2.093 | 1.277 |
-| disp_h100 | 20 | 13 | 13 | 8.619 | n/a | False | 8.734 | 8.345 | 7.957 | 7.180 | 5.626 |
-| disp_b200 | 1 | 51 | 8 | -0.396 | [-4.13, 3.67] | False | 0.040 | 0.009 | -0.022 | -0.084 | -0.208 |
-| disp_b200 | 5 | 43 | 36 | 4.129 | [0.70, 9.14] | True | 3.231 | 3.031 | 2.830 | 2.429 | 1.627 |
-| disp_b200 | 20 | 13 | 13 | 8.619 | n/a | False | 8.734 | 8.345 | 7.957 | 7.180 | 5.626 |
-| avail_h100 | 1 | 51 | 10 | -2.540 | [-4.89, -0.01] | False | -0.121 | -0.160 | -0.199 | -0.276 | -0.431 |
-| avail_h100 | 5 | 43 | 37 | 2.821 | [0.17, 6.24] | True | 2.519 | 2.315 | 2.110 | 1.702 | 0.886 |
-| avail_h100 | 20 | 13 | 13 | 0.751 | n/a | False | 2.569 | 2.250 | 1.930 | 1.290 | 0.011 |
-| avail_b200 | 1 | 51 | 9 | -2.885 | [-5.28, -0.40] | False | -0.153 | -0.188 | -0.223 | -0.292 | -0.431 |
-| avail_b200 | 5 | 43 | 37 | 3.696 | [0.57, 8.13] | True | 3.029 | 2.824 | 2.618 | 2.208 | 1.388 |
-| avail_b200 | 20 | 13 | 13 | 8.619 | n/a | False | 8.734 | 8.345 | 7.957 | 7.180 | 5.626 |
+| level_h100 | 1 | 52 | 10 | -1.980 | [-5.73, 1.84] | False | -0.055 | -0.093 | -0.131 | -0.207 | -0.360 |
+| level_h100 | 5 | 44 | 37 | 3.348 | [0.14, 7.86] | True | 2.780 | 2.578 | 2.377 | 1.974 | 1.168 |
+| level_h100 | 20 | 14 | 14 | 7.350 | n/a | False | 8.260 | 7.871 | 7.483 | 6.706 | 5.152 |
+| level_b200 | 1 | 52 | 8 | 2.389 | [-2.35, 6.10] | False | 0.175 | 0.144 | 0.114 | 0.052 | -0.071 |
+| level_b200 | 5 | 44 | 38 | 3.712 | [0.41, 8.72] | True | 3.062 | 2.855 | 2.648 | 2.234 | 1.406 |
+| level_b200 | 20 | 14 | 14 | 7.350 | n/a | False | 8.260 | 7.871 | 7.483 | 6.706 | 5.152 |
+| disp_h100 | 1 | 52 | 1 | -2.201 | [-3.89, 0.00] | False | -0.050 | -0.053 | -0.057 | -0.065 | -0.080 |
+| disp_h100 | 5 | 44 | 38 | 3.016 | [-0.19, 7.61] | False | 2.672 | 2.467 | 2.262 | 1.852 | 1.033 |
+| disp_h100 | 20 | 14 | 14 | 7.350 | n/a | False | 8.260 | 7.871 | 7.483 | 6.706 | 5.152 |
+| disp_b200 | 1 | 52 | 8 | -0.393 | [-4.10, 3.53] | False | 0.040 | 0.009 | -0.021 | -0.082 | -0.204 |
+| disp_b200 | 5 | 44 | 37 | 3.611 | [0.31, 8.41] | True | 2.987 | 2.785 | 2.584 | 2.181 | 1.375 |
+| disp_b200 | 20 | 14 | 14 | 7.350 | n/a | False | 8.260 | 7.871 | 7.483 | 6.706 | 5.152 |
+| avail_h100 | 1 | 52 | 10 | -2.515 | [-4.70, 0.04] | False | -0.119 | -0.157 | -0.195 | -0.271 | -0.422 |
+| avail_h100 | 5 | 44 | 38 | 2.442 | [-0.16, 5.62] | False | 2.290 | 2.085 | 1.881 | 1.471 | 0.651 |
+| avail_h100 | 20 | 14 | 14 | 0.764 | n/a | False | 2.535 | 2.211 | 1.886 | 1.237 | -0.062 |
+| avail_b200 | 1 | 52 | 9 | -2.857 | [-5.21, -0.41] | False | -0.150 | -0.184 | -0.218 | -0.286 | -0.423 |
+| avail_b200 | 5 | 44 | 38 | 3.231 | [0.06, 7.48] | True | 2.789 | 2.583 | 2.377 | 1.965 | 1.141 |
+| avail_b200 | 20 | 14 | 14 | 7.350 | n/a | False | 8.260 | 7.871 | 7.483 | 6.706 | 5.152 |
 
 ## Gate
 
@@ -121,13 +121,13 @@ Trades only when the forecast exceeds the round-trip cost. Mean net return per w
 | level_b200|h5 | False | False | True | False | False |
 | level_b200|h20 | False | False | False | False | False |
 | disp_h100|h1 | False | False | False | False | False |
-| disp_h100|h5 | False | False | True | False | False |
+| disp_h100|h5 | False | False | False | False | False |
 | disp_h100|h20 | False | False | False | False | False |
 | disp_b200|h1 | False | False | False | False | False |
 | disp_b200|h5 | False | False | True | False | False |
 | disp_b200|h20 | False | False | False | False | False |
 | avail_h100|h1 | False | False | False | False | False |
-| avail_h100|h5 | False | False | True | False | False |
+| avail_h100|h5 | False | False | False | False | False |
 | avail_h100|h20 | False | False | False | False | False |
 | avail_b200|h1 | False | False | False | False | False |
 | avail_b200|h5 | False | False | True | False | False |
@@ -139,60 +139,60 @@ p adj: Benjamini-Hochberg over the 54 tests.
 
 | target | signal | h | n | non-zero | slope | rho | rho 95% CI | p HAC | p adj | p perm | passes | note |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| neocloud | level_h100 | 1 | 71 | 33 | 0.059 | 0.026 | [-0.27, 0.25] | 0.812 | 1.000 | 0.831 | False |  |
-| neocloud | level_h100 | 5 | 67 | 30 | 0.069 | 0.014 | [-0.23, 0.18] | 0.873 | 1.000 | 0.949 | False |  |
-| neocloud | level_h100 | 20 | 52 | 20 | n/a | -0.186 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| neocloud | level_b200 | 1 | 71 | 26 | -0.669 | -0.302 | [-0.45, -0.17] | 0.001 | 0.046 | 0.028 | True |  |
-| neocloud | level_b200 | 5 | 67 | 26 | -0.725 | -0.154 | [-0.29, 0.03] | 0.046 | 0.625 | 0.169 | False |  |
-| neocloud | level_b200 | 20 | 52 | 23 | n/a | -0.273 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| neocloud | disp_h100 | 1 | 71 | 54 | 0.022 | 0.016 | [-0.16, 0.20] | 0.871 | 1.000 | 0.845 | False |  |
-| neocloud | disp_h100 | 5 | 67 | 52 | -0.407 | -0.135 | [-0.39, 0.10] | 0.183 | 1.000 | 0.085 | False |  |
-| neocloud | disp_h100 | 20 | 52 | 44 | n/a | -0.089 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| neocloud | disp_b200 | 1 | 71 | 15 | 0.246 | 0.239 | [-0.05, 0.42] | 0.002 | 0.049 | 0.099 | False |  |
-| neocloud | disp_b200 | 5 | 67 | 15 | 0.267 | 0.122 | [-0.14, 0.27] | 0.094 | 0.807 | 0.203 | False |  |
-| neocloud | disp_b200 | 20 | 52 | 11 | n/a | 0.226 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| neocloud | avail_h100 | 1 | 71 | 21 | -0.011 | -0.086 | [-0.29, 0.15] | 0.498 | 1.000 | 0.479 | False |  |
-| neocloud | avail_h100 | 5 | 67 | 21 | -0.009 | -0.034 | [-0.17, 0.11] | 0.528 | 1.000 | 0.644 | False |  |
-| neocloud | avail_h100 | 20 | 52 | 15 | n/a | -0.030 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| neocloud | avail_b200 | 1 | 71 | 16 | -0.010 | -0.083 | [-0.29, 0.16] | 0.520 | 1.000 | 0.479 | False |  |
-| neocloud | avail_b200 | 5 | 67 | 16 | -0.010 | -0.038 | [-0.18, 0.10] | 0.467 | 1.000 | 0.627 | False |  |
-| neocloud | avail_b200 | 20 | 52 | 13 | n/a | -0.039 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | level_h100 | 1 | 71 | 33 | -0.023 | -0.029 | [-0.30, 0.14] | 0.785 | 1.000 | 0.887 | False |  |
-| gpu_semis | level_h100 | 5 | 67 | 30 | 0.143 | 0.062 | [-0.20, 0.24] | 0.465 | 1.000 | 0.593 | False |  |
-| gpu_semis | level_h100 | 20 | 52 | 20 | n/a | -0.142 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | level_b200 | 1 | 71 | 26 | -0.174 | -0.216 | [-0.52, 0.03] | 0.194 | 1.000 | 0.099 | False |  |
-| gpu_semis | level_b200 | 5 | 67 | 26 | -0.203 | -0.092 | [-0.25, 0.07] | 0.201 | 1.000 | 0.542 | False |  |
-| gpu_semis | level_b200 | 20 | 52 | 23 | n/a | -0.273 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | disp_h100 | 1 | 71 | 54 | 0.028 | 0.055 | [-0.16, 0.32] | 0.658 | 1.000 | 0.592 | False |  |
-| gpu_semis | disp_h100 | 5 | 67 | 52 | -0.135 | -0.096 | [-0.34, 0.11] | 0.304 | 1.000 | 0.186 | False |  |
-| gpu_semis | disp_h100 | 20 | 52 | 44 | n/a | -0.061 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | disp_b200 | 1 | 71 | 15 | 0.091 | 0.242 | [-0.10, 0.52] | 0.105 | 0.807 | 0.070 | False |  |
-| gpu_semis | disp_b200 | 5 | 67 | 15 | 0.071 | 0.069 | [-0.23, 0.25] | 0.482 | 1.000 | 0.627 | False |  |
-| gpu_semis | disp_b200 | 20 | 52 | 11 | n/a | 0.236 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | avail_h100 | 1 | 71 | 21 | -0.001 | -0.016 | [-0.24, 0.27] | 0.905 | 1.000 | 0.901 | False |  |
-| gpu_semis | avail_h100 | 5 | 67 | 21 | -0.007 | -0.053 | [-0.16, 0.06] | 0.261 | 1.000 | 0.339 | False |  |
-| gpu_semis | avail_h100 | 20 | 52 | 15 | n/a | -0.017 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| gpu_semis | avail_b200 | 1 | 71 | 16 | -0.000 | -0.004 | [-0.23, 0.28] | 0.980 | 1.000 | 0.972 | False |  |
-| gpu_semis | avail_b200 | 5 | 67 | 16 | -0.007 | -0.059 | [-0.17, 0.06] | 0.214 | 1.000 | 0.373 | False |  |
-| gpu_semis | avail_b200 | 20 | 52 | 13 | n/a | -0.028 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | level_h100 | 1 | 71 | 33 | -0.052 | -0.037 | [-0.19, 0.07] | 0.601 | 1.000 | 0.761 | False |  |
-| power_capacity | level_h100 | 5 | 67 | 30 | 0.230 | 0.072 | [-0.08, 0.24] | 0.273 | 1.000 | 0.508 | False |  |
-| power_capacity | level_h100 | 20 | 52 | 20 | n/a | 0.033 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | level_b200 | 1 | 71 | 26 | -0.355 | -0.256 | [-0.40, -0.09] | 0.020 | 0.353 | 0.056 | False |  |
-| power_capacity | level_b200 | 5 | 67 | 26 | 0.000 | 0.000 | [-0.22, 0.16] | 0.999 | 1.000 | 1.000 | False |  |
-| power_capacity | level_b200 | 20 | 52 | 23 | n/a | -0.040 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | disp_h100 | 1 | 71 | 54 | 0.086 | 0.098 | [-0.09, 0.30] | 0.357 | 1.000 | 0.338 | False |  |
-| power_capacity | disp_h100 | 5 | 67 | 52 | -0.116 | -0.059 | [-0.31, 0.17] | 0.579 | 1.000 | 0.542 | False |  |
-| power_capacity | disp_h100 | 20 | 52 | 44 | n/a | -0.014 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | disp_b200 | 1 | 71 | 15 | 0.104 | 0.162 | [-0.08, 0.31] | 0.062 | 0.670 | 0.239 | False |  |
-| power_capacity | disp_b200 | 5 | 67 | 15 | -0.028 | -0.020 | [-0.21, 0.15] | 0.817 | 1.000 | 0.864 | False |  |
-| power_capacity | disp_b200 | 20 | 52 | 11 | n/a | 0.016 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | avail_h100 | 1 | 71 | 21 | 0.000 | 0.003 | [-0.17, 0.21] | 0.975 | 1.000 | 0.972 | False |  |
-| power_capacity | avail_h100 | 5 | 67 | 21 | -0.007 | -0.043 | [-0.20, 0.14] | 0.502 | 1.000 | 0.475 | False |  |
-| power_capacity | avail_h100 | 20 | 52 | 15 | n/a | 0.016 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
-| power_capacity | avail_b200 | 1 | 71 | 16 | 0.001 | 0.007 | [-0.16, 0.22] | 0.951 | 1.000 | 0.944 | False |  |
-| power_capacity | avail_b200 | 5 | 67 | 16 | -0.007 | -0.041 | [-0.20, 0.14] | 0.541 | 1.000 | 0.492 | False |  |
-| power_capacity | avail_b200 | 20 | 52 | 13 | n/a | 0.016 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | level_h100 | 1 | 72 | 33 | 0.057 | 0.025 | [-0.28, 0.25] | 0.821 | 1.000 | 0.889 | False |  |
+| neocloud | level_h100 | 5 | 68 | 30 | 0.063 | 0.013 | [-0.22, 0.18] | 0.884 | 1.000 | 0.900 | False |  |
+| neocloud | level_h100 | 20 | 53 | 20 | n/a | -0.186 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | level_b200 | 1 | 72 | 26 | -0.677 | -0.303 | [-0.44, -0.17] | 0.001 | 0.039 | 0.042 | True |  |
+| neocloud | level_b200 | 5 | 68 | 26 | -0.751 | -0.157 | [-0.29, 0.02] | 0.034 | 0.455 | 0.183 | False |  |
+| neocloud | level_b200 | 20 | 53 | 23 | n/a | -0.275 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | disp_h100 | 1 | 72 | 54 | 0.021 | 0.015 | [-0.15, 0.19] | 0.875 | 1.000 | 0.819 | False |  |
+| neocloud | disp_h100 | 5 | 68 | 52 | -0.409 | -0.133 | [-0.38, 0.09] | 0.182 | 0.999 | 0.117 | False |  |
+| neocloud | disp_h100 | 20 | 53 | 44 | n/a | -0.090 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | disp_b200 | 1 | 72 | 15 | 0.246 | 0.237 | [-0.06, 0.42] | 0.002 | 0.043 | 0.083 | False |  |
+| neocloud | disp_b200 | 5 | 68 | 15 | 0.268 | 0.120 | [-0.13, 0.26] | 0.087 | 0.779 | 0.200 | False |  |
+| neocloud | disp_b200 | 20 | 53 | 11 | n/a | 0.225 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | avail_h100 | 1 | 72 | 21 | -0.011 | -0.085 | [-0.29, 0.15] | 0.499 | 1.000 | 0.347 | False |  |
+| neocloud | avail_h100 | 5 | 68 | 21 | -0.009 | -0.034 | [-0.17, 0.10] | 0.531 | 1.000 | 0.700 | False |  |
+| neocloud | avail_h100 | 20 | 53 | 15 | n/a | -0.031 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| neocloud | avail_b200 | 1 | 72 | 16 | -0.010 | -0.082 | [-0.29, 0.15] | 0.521 | 1.000 | 0.403 | False |  |
+| neocloud | avail_b200 | 5 | 68 | 16 | -0.010 | -0.037 | [-0.18, 0.09] | 0.469 | 1.000 | 0.633 | False |  |
+| neocloud | avail_b200 | 20 | 53 | 13 | n/a | -0.040 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | level_h100 | 1 | 72 | 33 | -0.024 | -0.030 | [-0.31, 0.14] | 0.776 | 1.000 | 0.792 | False |  |
+| gpu_semis | level_h100 | 5 | 68 | 30 | 0.140 | 0.060 | [-0.19, 0.23] | 0.477 | 1.000 | 0.483 | False |  |
+| gpu_semis | level_h100 | 20 | 53 | 20 | n/a | -0.142 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | level_b200 | 1 | 72 | 26 | -0.177 | -0.217 | [-0.51, 0.02] | 0.185 | 0.999 | 0.125 | False |  |
+| gpu_semis | level_b200 | 5 | 68 | 26 | -0.215 | -0.096 | [-0.26, 0.06] | 0.165 | 0.999 | 0.600 | False |  |
+| gpu_semis | level_b200 | 20 | 53 | 23 | n/a | -0.274 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | disp_h100 | 1 | 72 | 54 | 0.028 | 0.054 | [-0.17, 0.31] | 0.663 | 1.000 | 0.597 | False |  |
+| gpu_semis | disp_h100 | 5 | 68 | 52 | -0.136 | -0.095 | [-0.33, 0.12] | 0.301 | 1.000 | 0.200 | False |  |
+| gpu_semis | disp_h100 | 20 | 53 | 44 | n/a | -0.061 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | disp_b200 | 1 | 72 | 15 | 0.091 | 0.240 | [-0.09, 0.52] | 0.101 | 0.779 | 0.097 | False |  |
+| gpu_semis | disp_b200 | 5 | 68 | 15 | 0.071 | 0.068 | [-0.21, 0.25] | 0.473 | 1.000 | 0.550 | False |  |
+| gpu_semis | disp_b200 | 20 | 53 | 11 | n/a | 0.235 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | avail_h100 | 1 | 72 | 21 | -0.001 | -0.016 | [-0.23, 0.27] | 0.905 | 1.000 | 0.931 | False |  |
+| gpu_semis | avail_h100 | 5 | 68 | 21 | -0.007 | -0.052 | [-0.17, 0.06] | 0.268 | 1.000 | 0.383 | False |  |
+| gpu_semis | avail_h100 | 20 | 53 | 15 | n/a | -0.017 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| gpu_semis | avail_b200 | 1 | 72 | 16 | -0.000 | -0.004 | [-0.22, 0.28] | 0.979 | 1.000 | 0.986 | False |  |
+| gpu_semis | avail_b200 | 5 | 68 | 16 | -0.007 | -0.059 | [-0.17, 0.06] | 0.218 | 1.000 | 0.400 | False |  |
+| gpu_semis | avail_b200 | 20 | 53 | 13 | n/a | -0.029 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | level_h100 | 1 | 72 | 33 | -0.053 | -0.038 | [-0.20, 0.07] | 0.594 | 1.000 | 0.653 | False |  |
+| power_capacity | level_h100 | 5 | 68 | 30 | 0.225 | 0.069 | [-0.09, 0.23] | 0.268 | 1.000 | 0.567 | False |  |
+| power_capacity | level_h100 | 20 | 53 | 20 | n/a | 0.031 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | level_b200 | 1 | 72 | 26 | -0.359 | -0.257 | [-0.40, -0.10] | 0.018 | 0.330 | 0.042 | False |  |
+| power_capacity | level_b200 | 5 | 68 | 26 | -0.021 | -0.007 | [-0.21, 0.14] | 0.921 | 1.000 | 0.950 | False |  |
+| power_capacity | level_b200 | 20 | 53 | 23 | n/a | -0.046 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | disp_h100 | 1 | 72 | 54 | 0.085 | 0.097 | [-0.09, 0.29] | 0.361 | 1.000 | 0.375 | False |  |
+| power_capacity | disp_h100 | 5 | 68 | 52 | -0.118 | -0.058 | [-0.30, 0.17] | 0.574 | 1.000 | 0.517 | False |  |
+| power_capacity | disp_h100 | 20 | 53 | 44 | n/a | -0.015 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | disp_b200 | 1 | 72 | 15 | 0.105 | 0.161 | [-0.10, 0.31] | 0.060 | 0.645 | 0.264 | False |  |
+| power_capacity | disp_b200 | 5 | 68 | 15 | -0.028 | -0.019 | [-0.21, 0.13] | 0.816 | 1.000 | 0.833 | False |  |
+| power_capacity | disp_b200 | 20 | 53 | 11 | n/a | 0.014 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | avail_h100 | 1 | 72 | 21 | 0.000 | 0.003 | [-0.16, 0.20] | 0.975 | 1.000 | 0.972 | False |  |
+| power_capacity | avail_h100 | 5 | 68 | 21 | -0.007 | -0.042 | [-0.20, 0.13] | 0.501 | 1.000 | 0.433 | False |  |
+| power_capacity | avail_h100 | 20 | 53 | 15 | n/a | 0.013 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
+| power_capacity | avail_b200 | 1 | 72 | 16 | 0.001 | 0.007 | [-0.15, 0.21] | 0.952 | 1.000 | 0.958 | False |  |
+| power_capacity | avail_b200 | 5 | 68 | 16 | -0.007 | -0.040 | [-0.20, 0.13] | 0.537 | 1.000 | 0.483 | False |  |
+| power_capacity | avail_b200 | 20 | 53 | 13 | n/a | 0.013 | n/a | n/a | n/a | n/a | False | too few windows for HAC at h=20 (n < 3h) |
 
 ## Diagnostic: cross-correlogram (descriptive, not a test)
 
@@ -200,15 +200,15 @@ corr(signal at session t, basket excess return of session t+k). k < 0: returns r
 
 | k | level_b200 | level_h100 |
 |---|---|---|
-| -5 | 0.03 [-0.12, 0.19] | -0.08 [-0.25, 0.19] |
-| -4 | -0.01 [-0.11, 0.10] | -0.31 [-0.45, -0.15] |
-| -3 | -0.11 [-0.23, 0.03] | 0.01 [-0.17, 0.26] |
-| -2 | -0.22 [-0.40, -0.03] | -0.18 [-0.35, 0.02] |
-| -1 | 0.04 [-0.28, 0.32] | -0.18 [-0.33, 0.03] |
-| 0 | -0.30 [-0.48, -0.13] | -0.00 [-0.27, 0.18] |
-| 1 | -0.08 [-0.31, 0.16] | 0.00 [-0.27, 0.26] |
-| 2 | 0.10 [-0.06, 0.24] | 0.11 [-0.06, 0.35] |
-| 3 | 0.01 [-0.20, 0.25] | 0.04 [-0.22, 0.22] |
-| 4 | 0.05 [-0.09, 0.26] | 0.28 [-0.11, 0.47] |
-| 5 | -0.03 [-0.15, 0.13] | 0.01 [-0.35, 0.22] |
+| -5 | -0.00 [-0.16, 0.17] | -0.11 [-0.29, 0.16] |
+| -4 | -0.01 [-0.10, 0.09] | -0.29 [-0.44, -0.13] |
+| -3 | -0.17 [-0.34, 0.01] | -0.05 [-0.29, 0.23] |
+| -2 | -0.24 [-0.41, -0.05] | -0.20 [-0.37, -0.02] |
+| -1 | 0.03 [-0.27, 0.33] | -0.17 [-0.31, 0.04] |
+| 0 | -0.30 [-0.47, -0.13] | -0.01 [-0.28, 0.18] |
+| 1 | -0.09 [-0.31, 0.17] | 0.00 [-0.27, 0.27] |
+| 2 | 0.09 [-0.07, 0.23] | 0.14 [-0.03, 0.37] |
+| 3 | 0.00 [-0.20, 0.25] | 0.04 [-0.23, 0.21] |
+| 4 | 0.04 [-0.09, 0.24] | 0.27 [-0.13, 0.46] |
+| 5 | 0.00 [-0.14, 0.16] | 0.05 [-0.25, 0.25] |
 

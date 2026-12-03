@@ -1,6 +1,6 @@
 # Claim 8 GPU2/GPU1 spread: shadow
 
-As of 2026-12-02. Plan: docs/spread_plan.md. Derived numbers only (D59). No orders.
+As of 2026-12-03. Plan: docs/spread_plan.md. Derived numbers only (D59). No orders.
 
 - SP-0 (own-index forward replication of R7-04): 97 forecasts, 45 with a 40-business-day outcome; waiting until 2027-07-01.
 - Latest own-index ratio ln(B200/H100) 0.848; forecast for 40 business days ahead 0.825 (B200 at 2.28x H100).

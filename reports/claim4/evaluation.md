@@ -1,8 +1,8 @@
 # Claim 4 evaluation: does our GPU rental index lead compute-linked equities?
 
-Generated 2026-12-03T22:18:26.709384+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
+Generated 2026-12-04T11:41:16.840383+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
 
-Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `569b74813b07421e...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
+Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `e6287613045e1643...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
 
 This report shows aggregate statistics only. Outcome: category-balanced basket of 21 compute-linked stocks minus XLK, from the open after the signal to the close h sessions later.
 
@@ -200,10 +200,10 @@ corr(signal at session t, basket excess return of session t+k). k < 0: returns r
 
 | k | level_b200 | level_h100 |
 |---|---|---|
-| -5 | -0.01 [-0.17, 0.17] | -0.11 [-0.28, 0.14] |
-| -4 | -0.02 [-0.10, 0.08] | -0.29 [-0.43, -0.11] |
-| -3 | -0.17 [-0.34, 0.00] | -0.05 [-0.29, 0.22] |
-| -2 | -0.24 [-0.40, -0.07] | -0.19 [-0.36, -0.03] |
+| -5 | 0.05 [-0.10, 0.22] | -0.08 [-0.25, 0.18] |
+| -4 | 0.01 [-0.09, 0.11] | -0.27 [-0.42, -0.07] |
+| -3 | -0.12 [-0.26, 0.05] | -0.02 [-0.24, 0.24] |
+| -2 | -0.21 [-0.38, -0.03] | -0.18 [-0.35, -0.02] |
 | -1 | -0.02 [-0.36, 0.30] | -0.21 [-0.35, -0.01] |
 | 0 | -0.31 [-0.47, -0.15] | -0.02 [-0.28, 0.16] |
 | 1 | -0.09 [-0.32, 0.15] | 0.00 [-0.26, 0.24] |

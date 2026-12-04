@@ -1,5 +1,5 @@
 # FP-K GPU1 vs Kalshi H100 monthly average: shadow
 
-As of 2026-12-03. Plan: docs/crossvenue_plan.md. No orders.
-- Kalshi implied-curve rows logged for KXH100MS: 18.
+As of 2026-12-04. Plan: docs/crossvenue_plan.md. No orders.
+- Kalshi implied-curve rows logged for KXH100MS: 19.
 - No CME settlements yet (GPU1 not listed, B8). Waiting.

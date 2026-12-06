@@ -13,33 +13,33 @@ Two series are kept (full history in `reports/own_index.csv`):
 
 | as_of_date | gpu_model | value | method | n_listings | n_providers | meets_coverage |
 |---|---|---|---|---|---|---|
-| 2026-12-05 | H100 | 3.200 | provider_weighted_median | 34 | 27 | True |
-| 2026-12-05 | B200 | 7.840 | provider_weighted_median | 17 | 13 | True |
+| 2026-12-06 | H100 | 3.200 | provider_weighted_median | 33 | 26 | True |
+| 2026-12-06 | B200 | 7.496 | provider_weighted_median | 16 | 12 | True |
 
 ## History panel, last 10 days
 
 | as_of_date | gpu_model | value | method | n_listings | n_providers | meets_coverage |
 |---|---|---|---|---|---|---|
-| 2026-11-23 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
-| 2026-11-23 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-24 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-24 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-25 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-25 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-26 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-26 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
-| 2026-11-27 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-27 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
-| 2026-11-28 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
+| 2026-11-27 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-28 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
+| 2026-11-28 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-29 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-29 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-12-01 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-12-01 | H100 | 3.840 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-12-02 | B200 | 8.500 | provider_weighted_median|panel6 | 16 | 5 | True |
 | 2026-12-02 | H100 | 3.640 | provider_weighted_median|panel12 | 36 | 11 | True |
-| 2026-12-04 | H100 | 3.490 | provider_weighted_median|panel12 | 30 | 9 | True |
 | 2026-12-04 | B200 | 8.895 | provider_weighted_median|panel6 | 14 | 4 | True |
+| 2026-12-04 | H100 | 3.490 | provider_weighted_median|panel12 | 30 | 9 | True |
+| 2026-12-05 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
+| 2026-12-05 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
 
 ## H100 by provider, latest day
 
@@ -54,24 +54,23 @@ Two series are kept (full history in `reports/own_index.csv`):
 | gmi | fastgpu | 1 | 2.600 | 2.600 | 2.600 |
 | northflank | fastgpu | 1 | 2.740 | 2.740 | 2.740 |
 | deepinfra | fastgpu | 1 | 2.900 | 2.900 | 2.900 |
-| civo | cgi | 1 | 2.990 | 2.990 | 2.990 |
+| fluence | fastgpu | 3 | 2.978 | 2.574 | 4.514 |
 | ovhcloud | fastgpu | 1 | 2.990 | 2.990 | 2.990 |
+| civo | cgi | 1 | 2.990 | 2.990 | 2.990 |
 | quantacloud | fastgpu | 1 | 3.070 | 3.070 | 3.070 |
-| fluence | fastgpu | 3 | 3.081 | 2.863 | 4.514 |
 | thundercompute | fastgpu | 1 | 3.200 | 3.200 | 3.200 |
 | massedcompute | cgi | 1 | 3.430 | 3.430 | 3.430 |
-| hyperbolic | cgi | 1 | 3.890 | 3.890 | 3.890 |
+| hyperbolic | cgi | 1 | 3.690 | 3.690 | 3.690 |
 | together | cgi | 1 | 3.990 | 3.990 | 3.990 |
 | daytona | fastgpu | 1 | 4.290 | 4.290 | 4.290 |
 | modal | fastgpu | 1 | 4.291 | 4.291 | 4.291 |
-| paperspace | fastgpu | 1 | 4.410 | 4.410 | 4.410 |
 | digitalocean | cgi | 1 | 4.410 | 4.410 | 4.410 |
+| paperspace | fastgpu | 1 | 4.410 | 4.410 | 4.410 |
+| crusoe | fastgpu | 1 | 4.500 | 4.500 | 4.500 |
 | nebius | cgi | 1 | 4.500 | 4.500 | 4.500 |
-| crusoe | cgi | 1 | 4.500 | 4.500 | 4.500 |
 | lambda | lambda | 5 | 4.690 | 3.790 | 4.890 |
 | replicate | fastgpu | 1 | 5.490 | 5.490 | 5.490 |
 | verda | verda | 1 | 5.563 | 5.563 | 5.563 |
-| coreweave | cgi | 1 | 8.070 | 8.070 | 8.070 |
 
 ## B200 by provider, latest day
 
@@ -81,12 +80,11 @@ Two series are kept (full history in `reports/own_index.csv`):
 | gmi | fastgpu | 1 | 5.000 | 5.000 | 5.000 |
 | lium | lium | 1 | 5.600 | 5.600 | 5.600 |
 | northflank | fastgpu | 1 | 5.870 | 5.870 | 5.870 |
+| fluence | fastgpu | 1 | 6.875 | 6.875 | 6.875 |
 | modal | fastgpu | 1 | 7.492 | 7.492 | 7.492 |
 | openrelay | fastgpu | 1 | 7.500 | 7.500 | 7.500 |
 | lambda | lambda | 4 | 7.840 | 7.690 | 7.990 |
-| crusoe | fastgpu | 1 | 8.500 | 8.500 | 8.500 |
 | nebius | cgi | 1 | 8.500 | 8.500 | 8.500 |
+| crusoe | fastgpu | 1 | 8.500 | 8.500 | 8.500 |
 | together | cgi | 1 | 9.290 | 9.290 | 9.290 |
-| verda | verda | 2 | 10.495 | 10.390 | 10.600 |
-| fluence | fastgpu | 1 | 12.227 | 12.227 | 12.227 |
-| coreweave | cgi | 1 | 14.380 | 14.380 | 14.380 |
+| verda | verda | 2 | 10.545 | 10.440 | 10.650 |

@@ -1,6 +1,6 @@
 # GPU1/GPU2 balance-of-month fair value
 
-As of 2026-12-05. Method: docs/bom_plan.md. Driftless random walk for the days not yet averaged; 90% range from the recent daily volatility. A **proxy** sheet uses our own index, not Silicon Data's: its level differs (basis risk). Research only; no orders.
+As of 2026-12-06. Method: docs/bom_plan.md. Driftless random walk for the days not yet averaged; 90% range from the recent daily volatility. A **proxy** sheet uses our own index, not Silicon Data's: its level differs (basis risk). Research only; no orders.
 
 ### GPU1 (proxy: our own index)
 
@@ -18,9 +18,9 @@ Daily volatility used: 0.0421 (60 daily changes).
 | Month | Days averaged | Realised avg | Fair value | 90% range | Market | Market - FV |
 |---|---|---|---|---|---|---|
 | 2026-12 | 4/23 | 8.611 | 8.846 | 8.412-9.302 | - | - |
-| 2027-01 | 0/21 | - | 8.895 | 7.841-10.090 | - | - |
-| 2027-02 | 0/20 | - | 8.895 | 7.507-10.539 | - | - |
-| 2027-03 | 0/23 | - | 8.895 | 7.249-10.914 | - | - |
+| 2027-01 | 0/21 | - | 8.895 | 7.841-10.091 | - | - |
+| 2027-02 | 0/20 | - | 8.895 | 7.507-10.540 | - | - |
+| 2027-03 | 0/23 | - | 8.895 | 7.248-10.916 | - | - |
 
 Daily volatility used: 0.0152 (60 daily changes).
 

@@ -3,6 +3,13 @@
 _Last updated: 2026-10-14, GetDeploying API first download. Branch
 `claude/compassionate-allen-uitctg`._
 
+
+## Final GetDeploying API download (2026-12-08; D60)
+
+- **Vintage:** `20261208T150047Z`, the last full download before research access ends on 2026-12-14.
+- **Coverage:** 133 providers requested, in 677 requests. History rows: H100 16,120; B200 6,976; H200 11,201. Vast.ai, RunPod and Together are excluded.
+- **Storage:** the archive is encrypted in `data/private/getdeploying_api/` and its decryption was verified. Its manifest is `reports/getdeploying_api/20261208T150047Z.json`, and the raw JSON stays in `var/`.
+- **GPU1/GPU2:** still no CME settlements (B8). Every futures shadow rule is waiting, and SP-0 has 49 of its outcomes.
 ## Insider-buying tracker and investing course (2026-10-27; D69)
 
 - **The tracker.** `.github/workflows/insiders.yml` runs each weekday morning.

@@ -1,16 +1,16 @@
-# Strategy lab: forward shadow, data through 2026-10-26
+# Strategy lab: forward shadow, data through 2026-12-07
 
-Shadow only: these books are simulated next to the SA2-M paper account and never send orders. Forward window starts 2026-10-19; 6 of 60 sessions so far. Plan: docs/modern_plan.md. Until 60 sessions exist these numbers are descriptive and decide nothing.
+Shadow only: these books are simulated next to the SA2-M paper account and never send orders. Forward window starts 2026-10-19; 35 of 60 sessions so far. Plan: docs/modern_plan.md. Until 60 sessions exist these numbers are descriptive and decide nothing.
 
 No MX strategy passed the one-shot confirmation (reports/statarb/modern/confirmation.md), so every forward number here is descriptive only.
 
 | Strategy | Forward sessions | Net return since start | Gross stock exposure now |
 |---|---|---|---|
-| SA2-M | 6 | -2.50% | 0.50 |
-| MX1 | 6 | -2.89% | 0.57 |
-| MX2a | 6 | -1.57% | 0.33 |
-| MX2b | 6 | +1.70% | 0.52 |
-| MX3-k1 | 6 | -1.48% | 0.60 |
-| MX3-k2 | 6 | -1.41% | 0.60 |
-| MX3-k3 | 6 | -1.44% | 0.60 |
-| MX4 | 6 | -1.37% | 0.60 |
+| SA2-M | 35 | -1.17% | 0.64 |
+| MX1 | 35 | -0.45% | 0.42 |
+| MX2a | 35 | -1.58% | 0.41 |
+| MX2b | 35 | +0.75% | 0.78 |
+| MX3-k1 | 35 | -1.43% | 0.62 |
+| MX3-k2 | 35 | -2.33% | 0.58 |
+| MX3-k3 | 35 | -0.94% | 0.55 |
+| MX4 | 35 | -0.53% | 0.56 |

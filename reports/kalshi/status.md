@@ -8,21 +8,18 @@ Plan: docs/kalshi_plan.md (pre-registered before any price was read). Ornn GPU i
 
 ## KB-1F forward
 
-- Trades 0 over 0 close dates; verdict: **waiting (0/30 close dates)**.
+- Trades 2 over 2 close dates; verdict: **waiting (2/30 close dates)**.
 
 ## KB-2 calibration (descriptive)
 
-- 105 market quotes; Brier 0.0829 (coin 0.25); logit slope 1.55 (SE 0.31; above 1 = under-confident)
+- 19 market quotes; Brier 0.0858 (coin 0.25); logit slope 1.51 (SE 0.68; above 1 = under-confident)
 
 | Mid bucket | n | Mean mid | YES rate |
 |---|---|---|---|
-| 0.0-0.1 | 27 | 0.04 | 0.00 |
-| 0.1-0.2 | 10 | 0.14 | 0.10 |
-| 0.2-0.3 | 10 | 0.25 | 0.40 |
-| 0.3-0.4 | 2 | 0.34 | 0.00 |
-| 0.4-0.5 | 5 | 0.45 | 0.60 |
-| 0.5-0.6 | 4 | 0.56 | 1.00 |
-| 0.6-0.7 | 6 | 0.63 | 0.83 |
-| 0.7-0.8 | 8 | 0.76 | 0.75 |
-| 0.8-0.9 | 10 | 0.85 | 1.00 |
-| 0.9-1.0 | 23 | 0.96 | 1.00 |
+| 0.0-0.1 | 4 | 0.06 | 0.00 |
+| 0.1-0.2 | 2 | 0.12 | 0.00 |
+| 0.2-0.3 | 2 | 0.24 | 0.50 |
+| 0.5-0.6 | 1 | 0.54 | 1.00 |
+| 0.6-0.7 | 3 | 0.63 | 0.67 |
+| 0.8-0.9 | 2 | 0.88 | 1.00 |
+| 0.9-1.0 | 5 | 0.97 | 1.00 |

@@ -13,33 +13,33 @@ Two series are kept (full history in `reports/own_index.csv`):
 
 | as_of_date | gpu_model | value | method | n_listings | n_providers | meets_coverage |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | H100 | 3.200 | provider_weighted_median | 48 | 36 | True |
-| 2026-12-11 | B200 | 7.840 | provider_weighted_median | 21 | 17 | True |
+| 2026-12-12 | H100 | 3.200 | provider_weighted_median | 48 | 36 | True |
+| 2026-12-12 | B200 | 7.496 | provider_weighted_median | 22 | 18 | True |
 
 ## History panel, last 10 days
 
 | as_of_date | gpu_model | value | method | n_listings | n_providers | meets_coverage |
 |---|---|---|---|---|---|---|
-| 2026-11-27 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
-| 2026-11-27 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-28 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-28 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-11-29 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-11-29 | H100 | 3.640 | provider_weighted_median|panel12 | 19 | 12 | True |
 | 2026-12-01 | B200 | 8.550 | provider_weighted_median|panel6 | 9 | 6 | True |
 | 2026-12-01 | H100 | 3.840 | provider_weighted_median|panel12 | 19 | 12 | True |
-| 2026-12-02 | H100 | 3.790 | provider_weighted_median|panel12 | 54 | 11 | True |
 | 2026-12-02 | B200 | 8.500 | provider_weighted_median|panel6 | 24 | 5 | True |
-| 2026-12-04 | B200 | 8.895 | provider_weighted_median|panel6 | 14 | 4 | True |
+| 2026-12-02 | H100 | 3.790 | provider_weighted_median|panel12 | 54 | 11 | True |
 | 2026-12-04 | H100 | 3.490 | provider_weighted_median|panel12 | 30 | 9 | True |
+| 2026-12-04 | B200 | 8.895 | provider_weighted_median|panel6 | 14 | 4 | True |
 | 2026-12-05 | B200 | 9.290 | provider_weighted_median|panel6 | 21 | 4 | True |
 | 2026-12-05 | H100 | 3.490 | provider_weighted_median|panel12 | 45 | 9 | True |
 | 2026-12-08 | B200 | 8.895 | provider_weighted_median|panel6 | 14 | 4 | True |
 | 2026-12-08 | H100 | 3.490 | provider_weighted_median|panel12 | 30 | 9 | True |
 | 2026-12-10 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
 | 2026-12-10 | H100 | 3.600 | provider_weighted_median|panel12 | 15 | 9 | True |
-| 2026-12-11 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
 | 2026-12-11 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
+| 2026-12-11 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
+| 2026-12-12 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
+| 2026-12-12 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
 
 ## H100 by provider, latest day
 
@@ -55,17 +55,17 @@ Two series are kept (full history in `reports/own_index.csv`):
 | openrelay | fastgpu | 1 | 2.600 | 2.600 | 2.600 |
 | gmicloud | gpurentalprices | 1 | 2.600 | 2.600 | 2.600 |
 | northflank | fastgpu | 1 | 2.740 | 2.740 | 2.740 |
+| spheron | gpurentalprices | 1 | 2.850 | 2.850 | 2.850 |
 | deepinfra | fastgpu | 1 | 2.900 | 2.900 | 2.900 |
-| spheron | gpurentalprices | 1 | 2.960 | 2.960 | 2.960 |
 | civo | cgi | 1 | 2.990 | 2.990 | 2.990 |
 | ovhcloud | fastgpu | 1 | 2.990 | 2.990 | 2.990 |
 | ovh | gpurentalprices | 1 | 2.990 | 2.990 | 2.990 |
 | quantacloud | fastgpu | 1 | 3.070 | 3.070 | 3.070 |
 | thundercompute | gpurentalprices | 1 | 3.200 | 3.200 | 3.200 |
+| scaleway | gpurentalprices | 2 | 3.264 | 3.102 | 3.426 |
 | hyperstack | fastgpu | 2 | 3.270 | 2.700 | 3.840 |
-| scaleway | gpurentalprices | 2 | 3.274 | 3.112 | 3.437 |
 | massedcompute | gpurentalprices | 3 | 3.280 | 3.100 | 3.430 |
-| fluence | fastgpu | 3 | 3.443 | 3.303 | 4.571 |
+| fluence | fastgpu | 3 | 3.443 | 3.300 | 4.485 |
 | jarvislabs | gpurentalprices | 1 | 3.490 | 3.490 | 3.490 |
 | runcrate | gpurentalprices | 1 | 3.870 | 3.870 | 3.870 |
 | hyperbolic | cgi | 1 | 3.990 | 3.990 | 3.990 |
@@ -90,16 +90,17 @@ Two series are kept (full history in `reports/own_index.csv`):
 | packet | fastgpu | 1 | 4.990 | 4.990 | 4.990 |
 | gmicloud | gpurentalprices | 1 | 5.000 | 5.000 | 5.000 |
 | gmi | fastgpu | 1 | 5.000 | 5.000 | 5.000 |
+| lium | lium | 1 | 5.600 | 5.600 | 5.600 |
 | northflank | fastgpu | 1 | 5.870 | 5.870 | 5.870 |
+| fluence | fastgpu | 1 | 6.665 | 6.665 | 6.665 |
 | daytona | gpurentalprices | 1 | 7.490 | 7.490 | 7.490 |
 | modal | fastgpu | 1 | 7.492 | 7.492 | 7.492 |
 | openrelay | fastgpu | 1 | 7.500 | 7.500 | 7.500 |
 | lambda | lambda | 4 | 7.840 | 7.690 | 7.990 |
 | vultr | fastgpu | 1 | 8.490 | 8.490 | 8.490 |
-| crusoe | fastgpu | 1 | 8.500 | 8.500 | 8.500 |
 | nebius | gpurentalprices | 1 | 8.500 | 8.500 | 8.500 |
+| crusoe | fastgpu | 1 | 8.500 | 8.500 | 8.500 |
 | together | gpurentalprices | 1 | 9.290 | 9.290 | 9.290 |
 | spheron | gpurentalprices | 1 | 9.590 | 9.590 | 9.590 |
 | baseten | fastgpu | 1 | 9.980 | 9.980 | 9.980 |
 | verda | verda | 2 | 10.545 | 10.440 | 10.650 |
-| fluence | fastgpu | 1 | 10.547 | 10.547 | 10.547 |

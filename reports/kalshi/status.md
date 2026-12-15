@@ -12,14 +12,3 @@ Plan: docs/kalshi_plan.md (pre-registered before any price was read). Ornn GPU i
 
 ## KB-2 calibration (descriptive)
 
-- 14 market quotes; Brier 0.1077 (coin 0.25); logit slope 1.35 (SE 0.69; above 1 = under-confident)
-
-| Mid bucket | n | Mean mid | YES rate |
-|---|---|---|---|
-| 0.0-0.1 | 2 | 0.07 | 0.00 |
-| 0.1-0.2 | 2 | 0.12 | 0.00 |
-| 0.2-0.3 | 2 | 0.24 | 0.50 |
-| 0.5-0.6 | 1 | 0.54 | 1.00 |
-| 0.6-0.7 | 2 | 0.61 | 0.50 |
-| 0.8-0.9 | 2 | 0.88 | 1.00 |
-| 0.9-1.0 | 3 | 0.97 | 1.00 |

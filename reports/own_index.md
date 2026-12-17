@@ -13,8 +13,8 @@ Two series are kept (full history in `reports/own_index.csv`):
 
 | as_of_date | gpu_model | value | method | n_listings | n_providers | meets_coverage |
 |---|---|---|---|---|---|---|
-| 2026-12-16 | H100 | 3.256 | provider_weighted_median | 50 | 38 | True |
-| 2026-12-16 | B200 | 7.595 | provider_weighted_median | 26 | 22 | True |
+| 2026-12-17 | H100 | 3.343 | provider_weighted_median | 41 | 32 | True |
+| 2026-12-17 | B200 | 7.840 | provider_weighted_median | 23 | 19 | True |
 
 ## History panel, last 10 days
 
@@ -38,46 +38,40 @@ Two series are kept (full history in `reports/own_index.csv`):
 | 2026-12-14 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
 | 2026-12-15 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
 | 2026-12-15 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
-| 2026-12-16 | H100 | 3.490 | provider_weighted_median|panel12 | 15 | 9 | True |
-| 2026-12-16 | B200 | 8.895 | provider_weighted_median|panel6 | 7 | 4 | True |
+| 2026-12-16 | H100 | 3.490 | provider_weighted_median|panel12 | 30 | 9 | True |
+| 2026-12-16 | B200 | 8.895 | provider_weighted_median|panel6 | 14 | 4 | True |
 
 ## H100 by provider, latest day
 
 | provider | source | n | median | min | max |
 |---|---|---|---|---|---|
 | clore | fastgpu | 1 | 0.919 | 0.919 | 0.919 |
-| lium | lium | 1 | 1.390 | 1.390 | 1.390 |
+| lium | lium | 2 | 1.345 | 1.300 | 1.390 |
 | octaspace | fastgpu | 1 | 1.480 | 1.480 | 1.480 |
-| voltagepark | gpurentalprices | 1 | 1.990 | 1.990 | 1.990 |
+| voltagepark | cgi | 1 | 1.990 | 1.990 | 1.990 |
 | theta | fastgpu | 1 | 2.290 | 2.290 | 2.290 |
-| hyperai | gpurentalprices | 1 | 2.400 | 2.400 | 2.400 |
 | kilawatt | fastgpu | 1 | 2.450 | 2.450 | 2.450 |
 | openrelay | fastgpu | 1 | 2.600 | 2.600 | 2.600 |
-| gmicloud | gpurentalprices | 1 | 2.600 | 2.600 | 2.600 |
 | gmi | fastgpu | 1 | 2.600 | 2.600 | 2.600 |
 | northflank | fastgpu | 1 | 2.740 | 2.740 | 2.740 |
 | deepinfra | fastgpu | 1 | 2.900 | 2.900 | 2.900 |
-| spheron | gpurentalprices | 1 | 2.960 | 2.960 | 2.960 |
-| civo | cgi | 1 | 2.990 | 2.990 | 2.990 |
 | ovhcloud | fastgpu | 1 | 2.990 | 2.990 | 2.990 |
-| ovh | gpurentalprices | 1 | 2.990 | 2.990 | 2.990 |
-| fluence | fastgpu | 3 | 3.081 | 3.081 | 3.256 |
-| thundercompute | gpurentalprices | 1 | 3.200 | 3.200 | 3.200 |
-| scaleway | gpurentalprices | 2 | 3.237 | 3.077 | 3.398 |
+| civo | cgi | 1 | 2.990 | 2.990 | 2.990 |
+| fluence | fastgpu | 3 | 3.026 | 2.974 | 3.256 |
+| quantacloud | fastgpu | 1 | 3.070 | 3.070 | 3.070 |
+| thundercompute | fastgpu | 1 | 3.200 | 3.200 | 3.200 |
 | hyperstack | fastgpu | 2 | 3.270 | 2.700 | 3.840 |
-| massedcompute | gpurentalprices | 3 | 3.280 | 3.100 | 3.430 |
-| jarvislabs | gpurentalprices | 1 | 3.490 | 3.490 | 3.490 |
-| everxcloud | fastgpu | 2 | 3.855 | 3.410 | 4.300 |
-| runcrate | gpurentalprices | 1 | 3.870 | 3.870 | 3.870 |
-| together | gpurentalprices | 1 | 3.990 | 3.990 | 3.990 |
+| massedcompute | cgi | 1 | 3.430 | 3.430 | 3.430 |
+| everxcloud | fastgpu | 2 | 3.770 | 3.240 | 4.300 |
 | hyperbolic | cgi | 1 | 3.990 | 3.990 | 3.990 |
-| daytona | gpurentalprices | 1 | 4.290 | 4.290 | 4.290 |
+| together | cgi | 1 | 3.990 | 3.990 | 3.990 |
+| daytona | fastgpu | 1 | 4.290 | 4.290 | 4.290 |
 | modal | fastgpu | 1 | 4.291 | 4.291 | 4.291 |
+| digitalocean | cgi | 1 | 4.410 | 4.410 | 4.410 |
 | paperspace | fastgpu | 1 | 4.410 | 4.410 | 4.410 |
-| digitalocean | gpurentalprices | 2 | 4.410 | 4.410 | 4.410 |
 | vultr | fastgpu | 1 | 4.450 | 4.450 | 4.450 |
+| nebius | cgi | 1 | 4.500 | 4.500 | 4.500 |
 | crusoe | fastgpu | 1 | 4.500 | 4.500 | 4.500 |
-| nebius | gpurentalprices | 1 | 4.500 | 4.500 | 4.500 |
 | lambda | lambda | 5 | 4.690 | 3.790 | 4.890 |
 | replicate | fastgpu | 1 | 5.490 | 5.490 | 5.490 |
 | verda | verda | 1 | 5.619 | 5.619 | 5.619 |
@@ -90,23 +84,20 @@ Two series are kept (full history in `reports/own_index.csv`):
 |---|---|---|---|---|---|
 | deepinfra | fastgpu | 1 | 4.890 | 4.890 | 4.890 |
 | packet | fastgpu | 1 | 4.990 | 4.990 | 4.990 |
-| gmicloud | gpurentalprices | 1 | 5.000 | 5.000 | 5.000 |
 | gmi | fastgpu | 1 | 5.000 | 5.000 | 5.000 |
 | lium | lium | 1 | 5.600 | 5.600 | 5.600 |
 | northflank | fastgpu | 1 | 5.870 | 5.870 | 5.870 |
-| fluence | fastgpu | 1 | 6.875 | 6.875 | 6.875 |
+| fluence | fastgpu | 1 | 6.601 | 6.601 | 6.601 |
 | hyperstack | fastgpu | 1 | 7.000 | 7.000 | 7.000 |
-| daytona | gpurentalprices | 1 | 7.490 | 7.490 | 7.490 |
 | modal | fastgpu | 1 | 7.492 | 7.492 | 7.492 |
 | openrelay | fastgpu | 1 | 7.500 | 7.500 | 7.500 |
 | lambda | lambda | 4 | 7.840 | 7.690 | 7.990 |
 | everxcloud | fastgpu | 1 | 7.920 | 7.920 | 7.920 |
 | hostinger | fastgpu | 1 | 7.970 | 7.970 | 7.970 |
-| spheron | gpurentalprices | 1 | 8.390 | 8.390 | 8.390 |
 | vultr | fastgpu | 1 | 8.490 | 8.490 | 8.490 |
-| nebius | gpurentalprices | 1 | 8.500 | 8.500 | 8.500 |
 | crusoe | fastgpu | 1 | 8.500 | 8.500 | 8.500 |
-| together | gpurentalprices | 1 | 9.290 | 9.290 | 9.290 |
+| nebius | cgi | 1 | 8.500 | 8.500 | 8.500 |
+| together | cgi | 1 | 9.290 | 9.290 | 9.290 |
 | baseten | fastgpu | 1 | 9.980 | 9.980 | 9.980 |
 | verda | verda | 2 | 10.545 | 10.440 | 10.650 |
 | comfycloud | fastgpu | 1 | 11.230 | 11.230 | 11.230 |

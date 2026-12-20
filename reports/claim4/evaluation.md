@@ -1,8 +1,8 @@
 # Claim 4 evaluation: does our GPU rental index lead compute-linked equities?
 
-Generated 2026-12-19T02:36:51.213488+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
+Generated 2026-12-20T02:20:06.536676+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
 
-Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `79fbbdf4b751dfb9...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
+Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `f7161b7cad666ba2...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
 
 This report shows aggregate statistics only. Outcome: category-balanced basket of 21 compute-linked stocks minus XLK, from the open after the signal to the close h sessions later.
 
@@ -200,11 +200,11 @@ corr(signal at session t, basket excess return of session t+k). k < 0: returns r
 
 | k | level_b200 | level_h100 |
 |---|---|---|
-| -5 | 0.04 [-0.10, 0.21] | -0.07 [-0.23, 0.15] |
-| -4 | 0.01 [-0.08, 0.10] | -0.20 [-0.38, 0.04] |
-| -3 | -0.12 [-0.25, 0.05] | -0.03 [-0.25, 0.19] |
-| -2 | -0.20 [-0.36, -0.03] | -0.15 [-0.31, 0.02] |
-| -1 | -0.05 [-0.38, 0.23] | -0.15 [-0.30, 0.06] |
+| -5 | 0.04 [-0.10, 0.21] | -0.08 [-0.24, 0.15] |
+| -4 | 0.01 [-0.08, 0.10] | -0.23 [-0.39, -0.01] |
+| -3 | -0.12 [-0.25, 0.05] | -0.05 [-0.27, 0.18] |
+| -2 | -0.20 [-0.36, -0.03] | -0.15 [-0.31, 0.01] |
+| -1 | -0.05 [-0.38, 0.23] | -0.19 [-0.33, -0.00] |
 | 0 | -0.29 [-0.43, -0.15] | -0.05 [-0.29, 0.12] |
 | 1 | -0.09 [-0.29, 0.11] | -0.00 [-0.24, 0.22] |
 | 2 | 0.10 [-0.05, 0.24] | 0.12 [-0.03, 0.31] |

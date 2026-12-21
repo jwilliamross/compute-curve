@@ -6,10 +6,10 @@ No MX strategy passed the one-shot confirmation (reports/statarb/modern/confirma
 
 | Strategy | Forward sessions | Net return since start | Gross stock exposure now |
 |---|---|---|---|
-| SA2-M | 44 | +0.07% | 0.59 |
-| MX1 | 44 | +0.37% | 0.34 |
+| SA2-M | 44 | +0.10% | 0.59 |
+| MX1 | 44 | +0.38% | 0.34 |
 | MX2a | 44 | -1.65% | 0.33 |
-| MX2b | 44 | +1.08% | 0.65 |
+| MX2b | 44 | +1.13% | 0.65 |
 | MX3-k1 | 44 | -1.86% | 0.60 |
 | MX3-k2 | 44 | -1.69% | 0.62 |
 | MX3-k3 | 44 | -1.51% | 0.72 |

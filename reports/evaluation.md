@@ -1,6 +1,6 @@
 # Evaluation of the three claims (real data only)
 
-Generated 2026-12-21T02:34:41.424946+00:00. Variants declared project-wide: 66.
+Generated 2026-12-22T04:07:12.811048+00:00. Variants declared project-wide: 66.
 No synthetic data is used in this report.
 
 ## Bottom line
@@ -11,8 +11,8 @@ None of the three claims can be tested on 2026-10-05. GPU1/GPU2 are not listed (
 
 | product | own_headline_days | own_panel_days | settlement_index_days | settlement_trade_days | complete_published_months |
 |---|---|---|---|---|---|
-| GPU1 | 169 | 131 | 0 | 0 | 0 |
-| GPU2 | 169 | 131 | 0 | 0 | 0 |
+| GPU1 | 170 | 132 | 0 | 0 | 0 |
+| GPU2 | 170 | 132 | 0 | 0 | 0 |
 
 ## Descriptive statistics of the price series held
 
@@ -20,14 +20,14 @@ Annualized volatility of log changes (calendar days for daily series, weeks for 
 
 | series | gpu | first | last | n_obs | last_value | share_unchanged | ann_vol | ann_vol_ci_low | ann_vol_ci_high |
 |---|---|---|---|---|---|---|---|---|---|
-| own headline | H100 | 2026-07-06 | 2026-12-21 | 169 | 3.990 | 0.571 | 0.549 | 0.407 | 0.671 |
-| own headline | B200 | 2026-07-06 | 2026-12-21 | 169 | 7.970 | 0.571 | 0.517 | 0.417 | 0.609 |
-| own history panel | H100 | 2026-08-04 | 2026-12-20 | 131 | 3.490 | 0.792 | 0.596 | 0.422 | 0.745 |
-| own history panel | B200 | 2026-08-04 | 2026-12-20 | 131 | 8.895 | 0.677 | 0.263 | 0.084 | 0.389 |
-| Computable GPU Index (daily close) | H100 | 2026-08-30 | 2026-12-21 | 114 | 3.971 | 0.000 | 0.336 | 0.258 | 0.415 |
-| Computable GPU Index (daily close) | B200 | 2026-08-30 | 2026-12-21 | 114 | 8.671 | 0.000 | 0.188 | 0.127 | 0.244 |
-| GetDeploying weekly median | H100 | 2025-10-06 | 2026-12-14 | 63 | 4.100 | 0.210 | 0.247 | 0.176 | 0.306 |
-| GetDeploying weekly median | B200 | 2025-10-06 | 2026-12-14 | 63 | 8.625 | 0.323 | 0.355 | 0.233 | 0.469 |
+| own headline | H100 | 2026-07-06 | 2026-12-22 | 170 | 3.990 | 0.568 | 0.538 | 0.405 | 0.658 |
+| own headline | B200 | 2026-07-06 | 2026-12-22 | 170 | 7.970 | 0.574 | 0.515 | 0.411 | 0.608 |
+| own history panel | H100 | 2026-08-04 | 2026-12-21 | 132 | 3.490 | 0.794 | 0.594 | 0.418 | 0.746 |
+| own history panel | B200 | 2026-08-04 | 2026-12-21 | 132 | 8.895 | 0.679 | 0.262 | 0.085 | 0.384 |
+| Computable GPU Index (daily close) | H100 | 2026-08-30 | 2026-12-22 | 115 | 3.981 | 0.000 | 0.334 | 0.257 | 0.415 |
+| Computable GPU Index (daily close) | B200 | 2026-08-30 | 2026-12-22 | 115 | 8.668 | 0.000 | 0.187 | 0.128 | 0.241 |
+| GetDeploying weekly median | H100 | 2025-10-06 | 2026-12-21 | 64 | 4.045 | 0.206 | 0.246 | 0.176 | 0.304 |
+| GetDeploying weekly median | B200 | 2025-10-06 | 2026-12-21 | 64 | 8.627 | 0.317 | 0.353 | 0.231 | 0.462 |
 
 Computable GPU Index data: (c) 2026 Computable, CC BY-NC 4.0. GetDeploying data: CC BY 4.0. gpurentalprices.com data: CC BY 4.0.
 
@@ -35,8 +35,8 @@ Computable GPU Index data: (c) 2026 Computable, CC BY-NC 4.0. GetDeploying data:
 
 A construction cross-check, not a tracking error against the settlement index.
 
-- H100: 105 overlapping days. Mean log difference (ours minus CGI) -0.096 [-0.116, -0.074]; RMSE 0.113; correlation of daily changes -0.15.
-- B200: 105 overlapping days. Mean log difference (ours minus CGI) +0.023 [+0.007, +0.040]; RMSE 0.049; correlation of daily changes 0.13.
+- H100: 106 overlapping days. Mean log difference (ours minus CGI) -0.097 [-0.117, -0.075]; RMSE 0.114; correlation of daily changes -0.15.
+- B200: 106 overlapping days. Mean log difference (ours minus CGI) +0.023 [+0.006, +0.040]; RMSE 0.049; correlation of daily changes 0.13.
 
 ## Our index versus the settlement index
 
@@ -63,12 +63,12 @@ Backtests on real futures history require CME settlements; see `reports/backtest
 
 Assumed B200/H100 throughput ratio 2.5 (range 1.8-3.0; docs/relative_value.md).
 
-- headline, 2026-12-21: H100 USD 3.990, B200 USD 7.970 per GPU-hour; break-even ratio 2.00 (min 1.85, median 2.10, max 2.48 over 169 days). B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
-- history panel, 2026-12-20: H100 USD 3.490, B200 USD 8.895 per GPU-hour; break-even ratio 2.55 (min 2.00, median 2.24, max 2.66 over 131 days). B200 is dearer per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
-- Computable GPU Index, 2026-12-21: break-even ratio 2.18. B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
-- GetDeploying weekly median, 2026-12-14: break-even ratio 2.10. B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
+- headline, 2026-12-22: H100 USD 3.990, B200 USD 7.970 per GPU-hour; break-even ratio 2.00 (min 1.85, median 2.10, max 2.48 over 170 days). B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
+- history panel, 2026-12-21: H100 USD 3.490, B200 USD 8.895 per GPU-hour; break-even ratio 2.55 (min 2.00, median 2.24, max 2.66 over 132 days). B200 is dearer per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
+- Computable GPU Index, 2026-12-22: break-even ratio 2.18. B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
+- GetDeploying weekly median, 2026-12-21: break-even ratio 2.13. B200 is cheaper per unit of compute at the central ratio; not robust: the break-even ratio lies inside the assumed range.
 
-- AR(1) vs random walk, 5-day spread change, 61 forecasts: MSE 0.004317 vs 0.004545; difference -0.000228 [-0.001044, +0.000647].
+- AR(1) vs random walk, 5-day spread change, 62 forecasts: MSE 0.004269 vs 0.004472; difference -0.000203 [-0.001005, +0.000693].
 - This tests the spot spread. A tradable test needs futures settlements.
 
 ## Cost assumptions

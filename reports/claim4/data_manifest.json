@@ -1,123 +1,123 @@
 {
   "adjustment": "all",
   "benchmark": "XLK",
-  "end": "2026-12-22",
+  "end": "2026-12-23",
   "feed": "sip",
   "note": "Prices are not stored in the repository (docs/decisions.md D29).",
   "provider": "Alpaca market data API (data.alpaca.markets)",
-  "rows": 3146,
-  "sha256": "96c5ad0bb88584aeff2d0075274bcfb8f8cf9d2ffc07de221d2cbdcc09981e7e",
+  "rows": 3168,
+  "sha256": "bde6ecb4abd7a7c79bb51ec400a724e56bd0d89ed2bb62981719d39eeb626a36",
   "start": "2026-06-01",
   "symbols": {
     "AMD": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "APLD": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "AVGO": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "BE": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "CBRS": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "CEG": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "CIFR": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "CORZ": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "CRWV": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "IREN": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "MRVL": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "MU": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "NBIS": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "NVDA": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "SMCI": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "TLN": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "TSM": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "VRT": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "VST": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "WULF": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "WYFI": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     },
     "XLK": {
-      "bars": 143,
+      "bars": 144,
       "first": "2026-06-01",
-      "last": "2026-12-22"
+      "last": "2026-12-23"
     }
   },
   "universe": {

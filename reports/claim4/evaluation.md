@@ -1,8 +1,8 @@
 # Claim 4 evaluation: does our GPU rental index lead compute-linked equities?
 
-Generated 2026-12-27T02:49:42.030534+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
+Generated 2026-12-28T03:14:33.269103+00:00. Pre-registration: `docs/claim4_plan.md`. Tests and evaluations declared for claim 4: 114; variant entries project-wide: 66.
 
-Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `8d1ba1055376dc8f...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
+Bars: Alpaca market data API, SIP feed, adjusted for splits and dividends. Bars are not stored in the repository (D29); manifest `reports/claim4/data_manifest.json`, SHA-256 `2fe0c13c9c1eb61e...`. Index: fixed-panel history series built from gpurentalprices.com data (CC BY 4.0, "GPU rental price data by gpurentalprices.com").
 
 This report shows aggregate statistics only. Outcome: category-balanced basket of 21 compute-linked stocks minus XLK, from the open after the signal to the close h sessions later.
 
@@ -73,7 +73,7 @@ Baselines: B0 zero excess return; B1 expanding mean. R2 OS: out-of-sample R-squa
 | level_b200 | 5 | 61 | -0.006 | 0.012 | 0.212 | 0.050 | 0.705 | 1.000 | False | 61 out-of-sample forecasts < 120 required |
 | level_b200 | 20 | 31 | -0.520 | -0.053 | n/a | n/a | 0.710 | n/a | False | 31 out-of-sample forecasts < 120 required |
 | disp_h100 | 1 | 69 | -0.047 | -0.031 | 0.871 | 0.955 | 0.478 | 1.000 | False | 69 out-of-sample forecasts < 120 required |
-| disp_h100 | 5 | 61 | -0.035 | -0.017 | 0.354 | 0.795 | 0.639 | 1.000 | False | 61 out-of-sample forecasts < 120 required |
+| disp_h100 | 5 | 61 | -0.035 | -0.017 | 0.354 | 0.796 | 0.639 | 1.000 | False | 61 out-of-sample forecasts < 120 required |
 | disp_h100 | 20 | 31 | -0.404 | 0.027 | n/a | n/a | 0.710 | n/a | False | 31 out-of-sample forecasts < 120 required |
 | disp_b200 | 1 | 69 | -0.040 | -0.025 | 0.283 | 0.234 | 0.536 | 1.000 | False | 69 out-of-sample forecasts < 120 required |
 | disp_b200 | 5 | 61 | -0.022 | -0.004 | 0.278 | 0.368 | 0.672 | 1.000 | False | 61 out-of-sample forecasts < 120 required |
@@ -157,7 +157,7 @@ p adj: Benjamini-Hochberg over the 54 tests.
 | neocloud | avail_b200 | 1 | 89 | 25 | -0.005 | -0.047 | [-0.28, 0.21] | 0.726 | 0.810 | 0.674 | False |  |
 | neocloud | avail_b200 | 5 | 85 | 24 | -0.029 | -0.102 | [-0.22, 0.03] | 0.112 | 0.337 | 0.182 | False |  |
 | neocloud | avail_b200 | 20 | 70 | 18 | -0.034 | -0.089 | [-0.19, -0.00] | 0.048 | 0.257 | 0.250 | False |  |
-| gpu_semis | level_h100 | 1 | 89 | 44 | -0.023 | -0.027 | [-0.20, 0.11] | 0.734 | 0.810 | 0.730 | False |  |
+| gpu_semis | level_h100 | 1 | 89 | 44 | -0.023 | -0.027 | [-0.20, 0.11] | 0.733 | 0.810 | 0.730 | False |  |
 | gpu_semis | level_h100 | 5 | 85 | 42 | 0.327 | 0.112 | [-0.07, 0.25] | 0.088 | 0.328 | 0.442 | False |  |
 | gpu_semis | level_h100 | 20 | 70 | 32 | 0.315 | 0.072 | [-0.20, 0.21] | 0.232 | 0.448 | 0.094 | False |  |
 | gpu_semis | level_b200 | 1 | 89 | 28 | -0.189 | -0.208 | [-0.43, -0.02] | 0.111 | 0.337 | 0.056 | False |  |

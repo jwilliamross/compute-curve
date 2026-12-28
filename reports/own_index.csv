@@ -230,7 +230,8 @@ as_of_date,gpu_model,value,method,n_listings,n_providers,meets_coverage,ts_avail
 2026-12-24,H100,3.49,provider_weighted_median,91,44,True,2026-12-24 11:19:53.040000+00:00,headline
 2026-12-25,H100,3.4146,provider_weighted_median,96,42,True,2026-12-25 09:17:28.050000+00:00,headline
 2026-12-26,H100,3.49,provider_weighted_median,96,44,True,2026-12-26 08:47:09.357000+00:00,headline
-2026-12-27,H100,3.84,provider_weighted_median,41,31,True,2026-12-27 02:47:57.989926+00:00,headline
+2026-12-27,H100,3.4146,provider_weighted_median,94,43,True,2026-12-27 08:47:07.157000+00:00,headline
+2026-12-28,H100,3.84,provider_weighted_median,40,31,True,2026-12-28 03:12:59.416590+00:00,headline
 2026-05-07,B200,6.095000000000001,provider_weighted_median,42,2,False,2026-05-07 20:40:52.292316+00:00,headline
 2026-05-08,B200,6.095000000000001,provider_weighted_median,42,2,False,2026-05-08 10:20:07.949226+00:00,headline
 2026-05-09,B200,6.095000000000001,provider_weighted_median,42,2,False,2026-05-09 10:01:55.591603+00:00,headline
@@ -462,7 +463,8 @@ as_of_date,gpu_model,value,method,n_listings,n_providers,meets_coverage,ts_avail
 2026-12-24,B200,7.99,provider_weighted_median,32,25,True,2026-12-24 11:19:53.040000+00:00,headline
 2026-12-25,B200,7.99,provider_weighted_median,34,25,True,2026-12-25 09:17:28.050000+00:00,headline
 2026-12-26,B200,7.97,provider_weighted_median,34,26,True,2026-12-26 08:47:09.357000+00:00,headline
-2026-12-27,B200,7.97,provider_weighted_median,22,18,True,2026-12-27 02:47:57.989926+00:00,headline
+2026-12-27,B200,7.97,provider_weighted_median,34,26,True,2026-12-27 08:47:07.157000+00:00,headline
+2026-12-28,B200,7.97,provider_weighted_median,23,19,True,2026-12-28 03:12:59.416590+00:00,headline
 2026-08-04,H100,3.225,provider_weighted_median|panel12,16,12,True,2026-08-04 07:56:54.817000+00:00,history_panel
 2026-08-05,H100,3.225,provider_weighted_median|panel12,16,12,True,2026-08-05 07:58:05.296000+00:00,history_panel
 2026-08-06,H100,3.225,provider_weighted_median|panel12,16,12,True,2026-08-06 07:57:19.403000+00:00,history_panel
@@ -600,6 +602,7 @@ as_of_date,gpu_model,value,method,n_listings,n_providers,meets_coverage,ts_avail
 2026-12-24,H100,3.99,provider_weighted_median|panel12,38,11,True,2026-12-24 11:19:53.040000+00:00,history_panel
 2026-12-25,H100,3.99,provider_weighted_median|panel12,39,11,True,2026-12-25 09:17:28.050000+00:00,history_panel
 2026-12-26,H100,3.99,provider_weighted_median|panel12,39,11,True,2026-12-26 08:47:09.357000+00:00,history_panel
+2026-12-27,H100,3.99,provider_weighted_median|panel12,38,11,True,2026-12-27 08:47:07.157000+00:00,history_panel
 2026-08-04,B200,6.92,provider_weighted_median|panel6,6,6,True,2026-08-04 07:56:54.817000+00:00,history_panel
 2026-08-05,B200,6.92,provider_weighted_median|panel6,6,6,True,2026-08-05 07:58:05.296000+00:00,history_panel
 2026-08-06,B200,6.92,provider_weighted_median|panel6,6,6,True,2026-08-06 07:57:19.403000+00:00,history_panel
@@ -737,3 +740,4 @@ as_of_date,gpu_model,value,method,n_listings,n_providers,meets_coverage,ts_avail
 2026-12-24,B200,9.29,provider_weighted_median|panel6,13,6,True,2026-12-24 11:19:53.040000+00:00,history_panel
 2026-12-25,B200,9.29,provider_weighted_median|panel6,13,6,True,2026-12-25 09:17:28.050000+00:00,history_panel
 2026-12-26,B200,9.29,provider_weighted_median|panel6,13,6,True,2026-12-26 08:47:09.357000+00:00,history_panel
+2026-12-27,B200,9.29,provider_weighted_median|panel6,13,6,True,2026-12-27 08:47:07.157000+00:00,history_panel

@@ -1,0 +1,144 @@
+{
+  "window": [
+    "2026-10-06",
+    "2026-12-30"
+  ],
+  "rows": [
+    {
+      "strategy": "SA2-M (weights)",
+      "accounting": "weights",
+      "n_sessions": 60,
+      "n_trades": 482,
+      "moments": {
+        "n": 60.0,
+        "mean": -0.00017585829320830446,
+        "sd": 0.011932037747420247,
+        "sr": -0.014738328601610878,
+        "sr_annual": -0.2339637133236764,
+        "sr_annual_se": 1.9016347566798544,
+        "skew": 1.8163093658289182,
+        "kurt": 8.64429476992815,
+        "rho": -0.08944669434877596,
+        "effective_n": 71.78800104863326
+      },
+      "hac_p_one_sided": 0.5629232336979584,
+      "ci_mean": [
+        -0.001474374715473049,
+        0.0014846126336464525
+      ],
+      "ci_sharpe": [
+        -2.341253029988492,
+        1.7926136985354482
+      ],
+      "stress_mean": -0.0005177461730090371,
+      "c2": false,
+      "p_holm": 0.9273827373376727,
+      "c1": false,
+      "confirmed": false,
+      "verdict": "forward test failed",
+      "confirmed_both": false
+    },
+    {
+      "strategy": "SA2-L (weights)",
+      "accounting": "weights",
+      "n_sessions": 60,
+      "n_trades": 161,
+      "moments": {
+        "n": 60.0,
+        "mean": 5.8219306682816044e-05,
+        "sd": 0.006789047949675099,
+        "sr": 0.008575474369068527,
+        "sr_annual": 0.13613143532978308,
+        "sr_annual_se": 1.8259685183602736,
+        "skew": 2.9857567986400655,
+        "kurt": 18.8260555931682,
+        "rho": -0.1006926537006903,
+        "effective_n": 73.43602773157076
+      },
+      "hac_p_one_sided": 0.46369136866883637,
+      "ci_mean": [
+        -0.0005504583874591273,
+        0.0008375480950149487
+      ],
+      "ci_sharpe": [
+        -1.9213627547238066,
+        1.8314240360566236
+      ],
+      "stress_mean": -8.546303755488005e-05,
+      "c2": false,
+      "p_holm": 0.9273827373376727,
+      "c1": false,
+      "confirmed": false,
+      "verdict": "forward test failed",
+      "confirmed_both": false
+    },
+    {
+      "strategy": "SA2-M (shares)",
+      "accounting": "shares",
+      "n_sessions": 60,
+      "n_trades": 482,
+      "moments": {
+        "n": 60.0,
+        "mean": 9.618899490660948e-05,
+        "sd": 0.010726354175664003,
+        "sr": 0.00896753858126776,
+        "sr_annual": 0.14235526175046886,
+        "sr_annual_se": 1.9126260398578938,
+        "skew": 1.2509313166128682,
+        "kurt": 5.505592842110291,
+        "rho": -0.06298630772969266,
+        "effective_n": 68.06643167534706
+      },
+      "hac_p_one_sided": 0.46139473048929364,
+      "ci_mean": [
+        -0.0010446168254092314,
+        0.0015482102518294015
+      ],
+      "ci_sharpe": [
+        -1.7413000648427501,
+        2.0830817120750025
+      ],
+      "stress_mean": -0.00023805300552121001,
+      "c2": false,
+      "p_holm": 0.9227894609785873,
+      "c1": false,
+      "confirmed": false,
+      "verdict": "forward test failed",
+      "confirmed_both": false
+    },
+    {
+      "strategy": "SA2-L (shares)",
+      "accounting": "shares",
+      "n_sessions": 60,
+      "n_trades": 161,
+      "moments": {
+        "n": 60.0,
+        "mean": 1.5661455942837618e-05,
+        "sd": 0.0056217364932594155,
+        "sr": 0.002785875140468794,
+        "sr_annual": 0.04422439683214537,
+        "sr_annual_se": 1.95510792448359,
+        "skew": 1.3260328352780686,
+        "kurt": 9.837102749097271,
+        "rho": -0.04513336105412173,
+        "effective_n": 65.67199973859553
+      },
+      "hac_p_one_sided": 0.4888653165987373,
+      "ci_mean": [
+        -0.0005398457309766403,
+        0.0006738553265077781
+      ],
+      "ci_sharpe": [
+        -1.7592352975395678,
+        1.9548369627526017
+      ],
+      "stress_mean": -0.00012655066071617712,
+      "c2": false,
+      "p_holm": 0.9227894609785873,
+      "c1": false,
+      "confirmed": false,
+      "verdict": "forward test failed",
+      "confirmed_both": false
+    }
+  ]
+}

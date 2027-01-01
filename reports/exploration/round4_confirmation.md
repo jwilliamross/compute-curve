@@ -1,6 +1,5 @@
 # Exploration round 4: R4-01 status
 
-Checked 2026-12-31 (UTC).
+Checked 2027-01-01 (UTC).
 
-Waiting for listings to 2026-12-31 (runs from 2027-01-01). No statistic is computed before then.
-Listing days collected in the window so far: 77.
+- R4-01 (H01 forward): confirmed: candidate for the forward test, p 0.017.

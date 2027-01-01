@@ -1,0 +1,46 @@
+{
+  "hid": "R4-01",
+  "n": 65,
+  "slope": -0.020106459093263966,
+  "slope_se": 0.009276253429799363,
+  "t_stat": -2.167519381119243,
+  "p_one_sided": 0.01696103174185993,
+  "p_holm": 0.01696103174185993,
+  "oos_r2_zero": 0.010219079314359836,
+  "oos_r2_mean": 0.005829117795892569,
+  "power": 0.9932552431544159,
+  "c1": true,
+  "c2": true,
+  "confirmed": true,
+  "verdict": "confirmed: candidate for the forward test",
+  "notes": [],
+  "replicates": "H01",
+  "frozen": {
+    "hid": "H01",
+    "spec": {
+      "hid": "H01",
+      "kind": "panel",
+      "data": "L",
+      "signal": "provider premium over the cross-provider median (H100 on-demand)",
+      "target": "provider's own matched 5-day change",
+      "horizon": "5 days",
+      "lag": 5,
+      "min_shift": 5,
+      "block": 5,
+      "expected_sign": -1,
+      "echo": false
+    },
+    "direction": -1,
+    "intercept": 0.002129428193358978,
+    "slope": -0.03632546946322318,
+    "slope_se_explore": 0.009964775119464944,
+    "n_explore": 51,
+    "rho_explore": -0.12429928855338077,
+    "y_mean_explore": 0.002027075948799871
+  },
+  "window": [
+    "2026-10-07",
+    "2026-12-26"
+  ],
+  "generated": "2027-01-01"
+}

@@ -1,6 +1,6 @@
 # Exploration round 1: candidates in shadow mode
 
-Updated 2027-01-01 04:00 UTC. A candidate is not a finding. It logs forecasts
+Updated 2027-01-02 03:41 UTC. A candidate is not a finding. It logs forecasts
 only, and the existing gate is evaluated only if it passes its forward test.
 
 ## H05: CGI H100 past 6-hour change → CGI H100 next 6-hour change
